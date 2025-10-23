@@ -1,0 +1,323 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.navbar{
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1) !important; 
+    transition: box-shadow 0.3s ease !important;
+    height: 70px !important;
+}
+.navbar-brand{
+    font-weight: 700 !important;
+    color:black !important;
+}
+.nav-link{
+    color: black !important;
+    font-weight: 500 !important;
+    gap: 20px !important;
+    padding: 8px 12px !important;
+}
+.nav-link:hover{
+    color: blue !important;
+}
+/* ------------Home-Section----------- */
+.Home-Section{
+    padding-top: 120px;
+}
+.left-h1{
+    color: rgb(38, 47, 112);
+    font-weight: bold;
+    font-size: 3rem;
+}
+.left-p{
+    color: rgb(102, 122, 173);
+    margin-top: 15px;
+    line-height: 25px;
+    font-size: 1rem;
+}
+.left-btn1{
+    background-color: rgb(255, 186, 205);
+    color: white;
+    padding: 12px 20px;
+    border-radius: 30px;
+    border: none;
+    font-weight: 500;
+    margin-top: 10px;
+}
+.left-btn2{
+    background-color: transparent;
+    color: #89d4f2;
+    border: 2px solid #89d4f2;
+    padding: 12px 20px;
+    border-radius: 30px;
+    font-weight: 500;
+    margin-top: 10px;
+    margin-left: 10px;
+}
+.left-btn2:hover{
+    background-color: rgb(162, 218, 242);
+    color: white;
+    border: none;
+}
+.right-img{
+    width: 100%;
+    max-width: 550px;
+    height: auto;
+}
+/* ----------------Assistance-Section----------------- */
+.Assistance-Section{
+    padding-top: 180px;
+}
+.Assistance-img{
+    width: 100%;
+    max-width: 550px;
+    height: auto;
+}
+.Assistance-h1{
+    color: rgb(38, 47, 112);
+    font-size: 2.875rem;
+    font-weight: bold;
+}
+.Assistance-p1{
+    color: rgb(136, 212, 242);
+    margin-top: 45px;
+    font-size: 1rem;
+    font-weight: bold;
+}
+.Assistance-p2{
+    color: rgb(101, 101, 115);
+    margin-top: 25px;
+    font-size: 1.1rem;
+}
+/* ----------------Work-Section---------------- */
+.Work-Section{
+    background-color: rgb(85, 198, 242);
+    padding-top: 100px;
+}
+.Work-h1{
+    text-align: center;
+    color: white;
+    font-weight: bold;
+}
+.Work-p1{
+    text-align: center;
+    color: white;
+    margin-top: 45px;
+    font-weight: bold;
+}
+.Work-img{
+    display: block;
+    margin:40px auto;
+    border: 12px solid white;
+    border-radius: 50%;
+}
+.Work-h4{
+    text-align: center;
+    color: white;
+    font-weight: bold;
+}
+.Work-p2{
+    text-align: center;
+    color: white;
+    margin-top: 15px;
+}
+/* -------------Searching-Section----------------- */
+.Searching-Section{
+    padding-top: 120px;
+}
+.Searching-img{
+    width: 100%;
+    max-width: 550px;
+    height: auto;
+}
+.Searching-h1{
+    color: rgb(38, 47, 112);
+    font-size: 2.875rem;
+    font-weight: bold;
+}
+.Searching-p1{
+    color: rgb(136, 212, 242);
+    margin-top: 45px;
+    font-size: 1rem;
+    font-weight: bold;
+}
+.Searching-p2{
+    color: rgb(101, 101, 115);
+    margin-top: 25px;
+    font-size: 1rem;
+    line-height: 30px;
+}
+.Searching-btn{
+    background-color: rgb(255, 186, 205);
+    color: white;
+    padding: 12px 20px;
+    border-radius: 30px;
+    border: none;
+    font-weight: 500;
+    margin-top: 10px;
+}
+/* ----------------Features-Section----------------- */
+.Features-Section{
+    background-color: rgb(242, 245, 247);
+    padding-top: 80px;
+    margin-top: 100px;
+}
+.Features-h1{
+    text-align: center;
+    color: rgb(38, 47, 112);
+    font-weight: bold;
+}
+.Features-p1{
+    text-align: center;
+    color: rgb(136, 212, 242);
+    margin-top: 45px;
+    font-weight: bold;
+}
+.Features-img{
+    display: block;
+    margin: 40px auto;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15); 
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 8px;
+}
+.Features-h5{
+    text-align: center;
+    color: rgb(38, 47, 112);
+    font-weight: bold;
+}
+.Features-p2{
+    text-align: center;
+    color: rgb(101, 101, 120);
+}
+/* ----------------Pricing-Section------------------- */
+.Pricing-Section{
+    background-color: rgb(59, 76, 161);
+    padding-top: 80px;
+    margin-top: 100px;
+}
+.Pricing-h1{
+    text-align: center;
+    color: white;
+    font-weight: bold;
+}
+.Pricing-p1{
+    text-align: center;
+    color: white;
+    margin-top: 45px;
+    font-weight: bolder;
+}
+.Pricing-Cards{
+    background-color: white;
+    width: 100%;
+    max-width: 320px;
+    height: 450px;
+    border-radius: 10px;
+    margin: 40px auto 0 auto;
+}
+.Pricing-h3{
+    text-align: center;
+    color: rgb(38, 47, 110);
+    padding-top: 30px;
+    font-weight: bold;
+}
+.Pricing-h2{
+    text-align: center;
+    color: rgb(255, 215, 135);
+    padding-top: 30px;
+    font-weight: bold;
+}
+.Pricing-p2{
+    text-align: center;
+    color: rgb(128, 150, 186);
+    margin-top: 20px;
+    font-weight: 500;
+}
+.Pricing-p3{
+    text-align: center;
+    color: rgb(128, 150, 186);
+    margin-top: 40px;
+    font-weight: 500;
+}
+.Pricing-btn{
+    display: block;
+    background-color: rgb(255, 186, 205);
+    color: white;
+    padding: 12px 20px;
+    border-radius: 30px;
+    border: none;
+    font-weight: 500;
+    margin: 30px auto;
+}
+/* ----------------Customers-Section--------------- */
+.Customers-Section{
+     background-color: rgb(59, 76, 161);
+    padding-top: 200px;
+}
+.Customers-h1{
+    text-align: center;
+    color: white;
+    font-weight: bold;
+}
+.Customers-p1{
+    text-align: center;
+    color: white;
+    margin-top: 45px;
+    font-weight: bold;
+}
+.Customers-Cards{
+    background-color: white;
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+.Customers-img{
+    width: 100%;
+    max-width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    margin-top: 20px;
+}
+.Customers-p2{
+    margin-top: 20px;
+    color: rgb(115, 115, 115);
+    font-size: 1.25rem;
+}
+/* --------------Account-Section------------ */
+.Account-Section{
+    background-color: rgb(255, 215, 135);
+    padding-top: 60px;
+}
+.Account-h3{
+    color: rgb(156, 132, 82);
+    font-weight: bold;
+}
+.Account-h1{
+    color: white;
+    font-weight: bold;
+}
+.Account-btn{
+    background-color: rgb(56, 71, 168);
+    color: white;
+    padding: 14px 24px;
+    border-radius: 30px;
+    border: none;
+}
+/* ----------Media-Quries------------- */
+@media (max-width: 768px) {
+  .Account-Section .d-flex {
+    flex-direction: column !important;
+    text-align: center !important;
+  }
+  .Account-left {
+    margin-bottom: 20px;
+  }
+  .Account-right {
+    text-align: center !important;
+  }
+}
